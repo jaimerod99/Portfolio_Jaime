@@ -1,0 +1,16 @@
+{
+  "name": "Jaime Rodríguez-Gachs | Portfolio técnico",
+  "short_name": "Jaime RG",
+  "description": "Portfolio DAW, backend, frontend, sistemas y automatización.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#050913",
+  "theme_color": "#050913",
+  "icons": [
+    {
+      "src": "assets/img/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
